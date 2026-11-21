@@ -1,5 +1,7 @@
 # Cash Burn Rate Analyzer
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Monthly expenses + revenue + cash on hand -> gross burn, net burn, runway in months and a zero-cash date, plus a trend from monthly cash balances. **Estimate only — verify with your CA / contract.**
 
 ## Run
